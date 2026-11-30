@@ -1,0 +1,14 @@
+FOTOS DE LA PÁGINA
+==================
+Guardá las fotos en esta carpeta con estos nombres exactos y aparecen solas en la web.
+Mientras no estén, se muestra un recuadro gris con el nombre de la foto.
+
+  hero.jpg        Foto de portada (arriba de todo). Horizontal, mínimo 1920 px de ancho.
+                  Alguien entrenando, luz fuerte, fondo oscuro.
+  entrenador.jpg  Foto del entrenador / equipo. Vertical (ej. 1000 x 1300 px).
+  gym-1.jpg       Sala principal. Horizontal (ej. 1600 x 1000 px).
+  gym-2.jpg       Zona de peso libre. Vertical o cuadrada (ej. 900 x 1000 px).
+  gym-3.jpg       Detalle: mancuernas / kettlebells. Vertical o cuadrada.
+
+Consejo: comprimí las fotos antes de subirlas (por ejemplo en squoosh.app) para que
+pesen menos de 300 KB cada una y la página cargue rápido en el celular.
