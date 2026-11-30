@@ -87,7 +87,7 @@
     <!-- ============ HERO ============ -->
     <section id="top" class="hero">
       <!-- Foto de fondo: guardá una foto real del gym como img/hero.jpg (horizontal, mín. 1920px de ancho) -->
-      <div class="hero-media"><img src="img/hero.jpg" alt="" fetchpriority="high" onerror="this.remove()"></div>
+      <div class="hero-media"><img src="img/hero.jpg" alt="" fetchpriority="high" onerror="this.remove()" onload="this.closest('.hero').classList.add('has-photo')"></div>
       <div class="hero-beam" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="grain" aria-hidden="true"></div>
