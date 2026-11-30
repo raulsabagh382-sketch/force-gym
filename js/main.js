@@ -3,7 +3,7 @@
   'use strict';
 
   // ⚠️ Número de WhatsApp del gym: código de país (54) + 9 + característica + número, sin espacios ni "+".
-  var WA_NUMBER = '5493854555842';
+  var WA_NUMBER = '5493854492121';
   var WA_GENERAL = 'Hola Force Training! Quiero info para empezar a entrenar.';
 
   function waLink(msg) {

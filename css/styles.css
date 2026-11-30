@@ -198,9 +198,10 @@ h1, h2, h3, p { margin: 0; }
 
 /* ---------- Testimonios ---------- */
 .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 40px; }
-.testimonial { border: 1px solid var(--line); border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px; background: var(--bg-2); }
+.testimonial { margin: 0; border: 1px solid var(--line); border-top: 3px solid var(--lime); border-radius: 0 0 6px 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px; background: var(--bg-2); }
+.testimonial::before { content: "\201C"; font-family: var(--display); font-size: 56px; line-height: .6; color: var(--lime); height: 22px; }
 .testimonial blockquote { margin: 0; font-size: 18px; line-height: 1.55; color: var(--text-soft); }
-.testimonial figcaption { font-family: var(--cond); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; font-size: 13px; color: var(--lime); }
+.testimonial figcaption { margin-top: auto;  font-family: var(--cond); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; font-size: 13px; color: var(--lime); }
 .testimonial figcaption span { color: var(--dim); }
 
 /* ---------- Ubicación ---------- */
